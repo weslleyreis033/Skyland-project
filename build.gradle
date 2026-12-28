@@ -1,1 +1,14 @@
-plugins { id "com.android.application" version "9.2.0" apply false }
+plugins { id "com.android.application" }
+android {
+    namespace "com.readaptado.skyfire"
+    compileSdk 37
+    defaultConfig {
+        applicationId "com.readaptado.skyfire"
+        minSdk 26
+        targetSdk 36
+        versionCode 1
+        versionName "1.0"
+        ndk { abiFilters "arm64-v8a" }
+    }
+}
+dependencies { implementation "org.mozilla.geckoview:geckoview:161.0.20261130185826" }
